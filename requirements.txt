@@ -1,0 +1,12 @@
+requests
+pandas
+pyarrow
+numpy
+matplotlib
+scipy
+statsmodels
+python-dotenv
+ipykernel
+torch
+gpytorch
+botorch
